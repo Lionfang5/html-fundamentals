@@ -37,10 +37,27 @@ content="https://nikeshshrestha.com/images/cafe.jpg">
     <a href = "#my-github">My github </a>
     <a href = "#contact-me"> My Contact </a>
     <a href = "#faq">FAQ</a>
+    <a href = "#welcome-dialog"> Welcome dialog </a>
    </nav>
     </header> 
   
 <main> 
+    <br>
+       <button type="button"
+        onclick="document.getElementById('welcome-dialog').showModal()">
+        Welcome Dialog
+    </button>
+
+    <dialog id="welcome-dialog">
+        <h2>Welcome!</h2>
+        <p>Thanks for visiting my website.</p>
+
+        <button type="button"
+            onclick="document.getElementById('welcome-dialog').close()">
+            Close
+        </button>
+    </dialog>
+
     
     <section id = "my-github">
         <a href = "https://github.com/Lionfang5"
