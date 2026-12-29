@@ -6,6 +6,7 @@ h1,h2
 p 
 {
     color: rgb(13, 209, 216);
+    display: block;
 }
 #about h2{
 color: orange;
@@ -47,4 +48,9 @@ h2 {
 p {
     font-size: 1rem;
     font-weight: 400;
+}
+nav {
+     display: flex;
+    flex-direction: row;
+    justify-content: space-around;
 }
